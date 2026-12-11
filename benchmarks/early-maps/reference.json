@@ -1,0 +1,18 @@
+{
+  "title": "MMO Gaming Guy — first maps Leap Slam Titan",
+  "sourceUrl": "https://maxroll.gg/poe2/pob/4legc00k",
+  "sourceCodeUrl": "https://maxroll.gg/poe2/api/pob/4legc00k",
+  "guideUrl": "https://www.youtube.com/watch?v=juj-MUoqp8g&t=34s",
+  "mechanicsUrl": "https://www.youtube.com/watch?v=juj-MUoqp8g&t=910s",
+  "stage": "Tier 1 waystone, just after the campaign",
+  "gamePatch": "0.2 (Dawn of the Hunt)",
+  "treeVersion": "0_2",
+  "characterLevel": 70,
+  "enemyLevel": 65,
+  "pobRelease": "v0.6.0",
+  "pobRevision": "0c724f6a8583a742d09b0b0696954cc794c1b14b",
+  "sourceSha256": "16f92dcfbf08e83e8a9dc1a136783eadecb7a6d1d59278db1252892a6ad8d7b6",
+  "publishedDps": 5607.1553155951,
+  "publishedLifeCost": 149,
+  "preserveSupports": ["Reach"]
+}
